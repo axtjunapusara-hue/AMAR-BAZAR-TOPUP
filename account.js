@@ -1,12 +1,12 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (AMAR BAZAR TOPUP)
 // =======================================================
-var website_name = "AMAR BAZAR TOPUP";
+var website_name = "amarbazartopup.com";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
 // =======================================================
-var telegram_channel_link = "https://t.me/amarbazartopup";
+var telegram_channel_link = "@mrtahrim71";
 
 // =======================================================
 // TELEGRAM GROUP LINK
